@@ -16,7 +16,7 @@ Generate a CSV with the results:
 cat *.tbl | grep ! | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results.csv
 ```
 
-Quickly read the results (hit 'q' to exit `less` when you're done):
+Quickly read the results (hit `q` to exit `less` when you're done):
 
 ```bash
 column -s, -t < all-results.csv | less -N -S
