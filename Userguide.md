@@ -78,7 +78,7 @@ cat *.tbl | grep ! | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' >
 
 Explanation:
 
-* `cat *.tbl` reads all the results tables and prints them to STDOUT. You can
+* `cat *.tbl` reads all the result tables and prints them to STDOUT. You can
   also run `cat some-file.tbl` to get the results of just one file in the CSV.
 * `grep !` filters the hits above the inclusion threshold (marked with "!")
 * `awk { ... }` reformats the hits: it selects the first 17 fields and prints them separated by commas
