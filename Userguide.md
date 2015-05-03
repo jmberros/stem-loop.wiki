@@ -1,6 +1,6 @@
 ## From an accesion codes list to the calibrated models
 
-Create a new folder for you work and then save there a plain-text file with
+Create a new directory for your work and then save there a plain-text file with
 the Rfam accession codes of the families you want to download.
 Write one accession code per line. 
 
