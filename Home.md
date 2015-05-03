@@ -31,4 +31,4 @@ To get `stem-loop` to work you need:
   * `colorize`
   * `pry-debugger` if you want to debug
 * Python 2.x with [Biopython](http://biopython.org/wiki/Download) and its dependencies.
-* For the commands to work like in the tutorial, you should add the `/bin` directory of this repo to your PATH.
+* For the commands to work as shown in the tutorial, you should add the `/bin` directory of this repo to your PATH.
