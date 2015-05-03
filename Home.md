@@ -2,7 +2,7 @@
 
 Download stockholms, build models, enqueue their calibration:
 
-`cat accession-codes | download-stockholms.rb | cmbuild.rb | cmcalibrate-enueque --cpu=1`
+`cat accession-codes | download-stockholms.rb | cmbuild.rb | cmcalibrate-enqueue --cpu=1`
 
 Search the calibrated models in every FASTA found in that directory:
 
