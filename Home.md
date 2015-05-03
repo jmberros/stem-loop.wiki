@@ -16,7 +16,10 @@ Generate a CSV with the results:
 
 To get `stem-loop` to work you will need to install:
 
-* Ruby (google `rbenv`) and the `mustache` rubygem.
+* Ruby (google `rbenv`) and these rubygems:
+  * `mustache`
+  * `colorize`
+  * `pry-debugger` if you want to debug
 * Python 2.x with:
   * Numpy: `sudo apt-get install numpy`
   * (Biopython)[http://biopython.org/wiki/Download]
