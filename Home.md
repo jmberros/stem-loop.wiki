@@ -24,4 +24,4 @@ To get `stem-loop` to work you need:
   * `mustache`
   * `colorize`
   * `pry-debugger` if you want to debug
-* Python 2.x with (Biopython)[http://biopython.org/wiki/Download] and its dependencies.
+* Python 2.x with [Biopython](http://biopython.org/wiki/Download) and its dependencies.
