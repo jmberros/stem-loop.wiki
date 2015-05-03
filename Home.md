@@ -1,4 +1,4 @@
-# Cheatsheet
+## Cheatsheet
 
 Download stockholms, build models, enqueue their calibration:
 
@@ -12,7 +12,7 @@ Generate a CSV with the results:
 
 `cat *.tbl | grep ! | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results.csv`
 
-# Install requirements
+## Install requirements
 
 To get `stem-loop` to work you will need to install:
 
