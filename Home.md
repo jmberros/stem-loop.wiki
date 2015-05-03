@@ -2,7 +2,9 @@
 
 Download stockholms, build models, enqueue their calibration:
 
-`cat accession-codes | download-stockholms.rb | cmbuild.rb | cmcalibrate-enqueue.rb --cpu=1`
+```bash
+cat accession-codes | download-stockholms.rb | cmbuild.rb | cmcalibrate-enqueue.rb --cpu=1
+```
 
 Search the calibrated models in every FASTA found in that directory:
 
@@ -10,7 +12,9 @@ Search the calibrated models in every FASTA found in that directory:
 
 Generate a CSV with the results:
 
-`cat *.tbl | grep ! | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results.csv`
+```bash
+cat *.tbl | grep ! | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results.csv
+```
 
 ## Install requirements
 
