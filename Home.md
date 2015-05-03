@@ -14,7 +14,7 @@ Generate a CSV with the results:
 
 ## Install requirements
 
-To get `stem-loop` to work you will need to install:
+To get `stem-loop` to work you need:
 
 * Ruby (google `rbenv`) and these rubygems:
   * `mustache`
