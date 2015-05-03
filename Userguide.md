@@ -1,12 +1,18 @@
 ## From an accesion codes list to the calibrated models
 
-Create a new directory for your work and then save there a plain-text file with
+Create a new directory for your work and then save a plain-text file with
 the Rfam accession codes of the families you want to download.
-Write one accession code per line. 
+Write one accession code per line, like this:
 
-Supposing you named the file `accesion-codes`, this command will download the
-stockholm alignments from Rfam, build the covariance models and enqueue a
-calibration job for each model. You must run this in the server:
+```
+RF001999
+RF001998
+(...)
+```
+
+Assuming you named the file `accesion-codes`, this command will download the
+stockholm alignments from Rfam, build the covariance models, and enqueue a
+calibration job for each model. You must run this on the server:
 
 ```bash
 cat accession-codes | download-stockholms.rb | cmbuild.rb | cmcalibrate-enqueue.rb --cpu=1
@@ -21,7 +27,7 @@ interested in the calibration, you can remove the last part of the previous comm
 cat accession-codes | download-stockholms.rb | cmbuild.rb
 ```
 
-Simlarly, remove the `| cmbuild.rb` bit to download the alignments, but
+Simlarly, remove the `| cmbuild.rb` bit to download the alignments but
 not build the covariance models.
 
 Finally, if you happen to want the calibration job files written, but not yet
@@ -33,12 +39,12 @@ cat accession-codes | download-stockholms.rb | cmbuild.rb | cmcalibrate-job --cp
 
 Every new file is created in the working directory.
 
-## From models and FASTAs to results in a csv
+## From models and FASTAs to results in a CSV
 
 Once you have the covariance models calibrated (files ending in `c.cm`), copy
-them to a new folder with the FASTAs you want to query. The wrapper command
+them to a new directory with the FASTAs you want to search. The wrapper command
 `cmsearch.rb` (don't miss the `.rb` part!) will use each model in the directory
-to perform a `cmsearch` in each FASTA (`.fa` or `.fna` fliles) it can find in
+to perform a `cmsearch` in each FASTA (`.fa` or `.fna` files) it can find in
 the same directory.
 
 You can also add the `--max` flag like this: `cmsearch.rb --max`. According to
@@ -63,7 +69,7 @@ you will have the results written in a `.tbl` and a `.cmsearch-output` file
 for each combination of model and target sequence in the directory. You don't
 need to concatenate all the FASTAs in one big multiFASTA for this process.
 
-You can then browse the results separately, or merge them in a CSV file with
+You can then browse the results separately or merge them in a CSV file with
 the following command:
 
 ```bash
