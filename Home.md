@@ -20,7 +20,7 @@ cat *.tbl | grep ! | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' >
 
 To get `stem-loop` to work you need:
 
-* Ruby (google `rbenv`) and these rubygems:
+* Ruby (use [rbenv](https://github.com/sstephenson/rbenv)) and these rubygems:
   * `mustache`
   * `colorize`
   * `pry-debugger` if you want to debug
