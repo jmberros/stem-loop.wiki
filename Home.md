@@ -20,6 +20,4 @@ To get `stem-loop` to work you will need to install:
   * `mustache`
   * `colorize`
   * `pry-debugger` if you want to debug
-* Python 2.x with:
-  * Numpy: `sudo apt-get install numpy`
-  * (Biopython)[http://biopython.org/wiki/Download]
+* Python 2.x with (Biopython)[http://biopython.org/wiki/Download] and its dependencies.
