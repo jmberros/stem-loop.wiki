@@ -6,7 +6,7 @@ Download stockholms, build models, enqueue their calibration:
 cat accession-codes | download-stockholms.rb | cmbuild.rb | cmcalibrate-enqueue.rb --cpu=1
 ```
 
-Search the calibrated models in every FASTA found in that directory:
+After the calibration is over, you can use the calibrated models to search every FASTA in that directory:
 
 `cmsearch.rb` or `cmsearch.rb --max`
 
