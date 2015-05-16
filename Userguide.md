@@ -30,6 +30,14 @@ cat accession-codes | download-stockholms.rb | cmbuild.rb
 Simlarly, remove the `| cmbuild.rb` bit to download the alignments but
 not build the covariance models.
 
+## If you already have the stockholm files
+In case you already downloaded the stockholm files, you can feed the `cmbuild.rb`
+command directly with a list of their names, like this:
+
+```bash
+ls *.sto | cmbuild.rb | cmcalibrate-enqueue.rb --cpu=1
+```
+
 Finally, if you happen to want the calibration job files written, but not yet
 enqueued, you can run this:
 
