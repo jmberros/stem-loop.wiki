@@ -88,7 +88,7 @@ Explanation:
 
 * `cat *.tbl` reads all the result tables and prints them to STDOUT. You can
   also run `cat some-file.tbl` to get the results of just one file in the CSV.
-* `grep !` filters the hits above the inclusion threshold (marked with "!"). If you want to filter only the hits *below* the inclusion threshold, do a `grep ?` (if that fails, you might need to escape the `?` sign like this: `grep \?`. Finally, if you want to include both cases, do a `grep '!\|?'`.
+* `grep !` filters the hits above the inclusion threshold (marked with "!"). If you want to filter only the hits *below* the inclusion threshold, do a `grep '?'`. Finally, if you want to include both cases, do a `grep '!\|?'`.
 * `awk { ... }` reformats the hits: it selects the first 17 fields and prints them separated by commas
 * `> all-results.csv` redirects the output to a CSV file. Name it however you like.
 
