@@ -91,7 +91,7 @@ Explanation:
 * `grep !` filters the hits above the inclusion threshold (marked with "!"). If you want to filter only the hits *below* the inclusion threshold, do a `grep '?'`. Finally, if you want to include both cases, do a `grep '!\|?'`. Copy this for the latter use:
 
 ```bash
-cat *.tbl | grep ! | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results.csv
+cat *.tbl | grep '!\|?' | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results-with-any-Evalue.csv
 ```
 
 * `awk { ... }` reformats the hits: it selects the first 17 fields and prints them separated by commas
