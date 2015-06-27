@@ -44,12 +44,29 @@ cmpress.py [-o minifam.cm]
 Este comando concatena todos los modelos del directorio en una base de datos y luego la indexa. El `-o all_models.cm` es opcional, sirve para elegir el nombre de la base de datos que se va a crear.
 
 ```bash
-cmscan.py minifam.cm --fasta some_fasta.fa
+cmscan-enqueue.py minifam.cm --fasta some_fasta.fa
 ```
+Este comando encola un único trabajo de búsqueda del FASTA `some_fasta.fa` en todos los modelos (reunidos en `minifam.cm`).
 
 ### 2. Correr `cmsearch` para cada combinación de modelo/FASTA por separado (muchos trabajos cortos)
 
 ```bash
 cmsearch.rb [--max]
 ```
+Este comando busca cada modelo en cada FASTA presente en el directorio.
+Se crea un archivo de resultados nuevo por cada combinación modelo/FASTA.
 El `--max` es opcional; hace una búsqueda extremadamente lenta, pero más exhaustiva.
+
+## Crear un .csv con los resultados
+
+Sea cual fuere el comando utilizado (`cmscan.py` o `cmsearch.rb`), los resultados se vuelcan en archivos `.tbl` que pueden transformarse en CSVs con el siguiente comando:
+
+Para tomar sólo los hits sobre el umbral de inclusión (`!`):
+```bash
+cat *.tbl | grep ! | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results.csv
+```
+
+Para tomar todos los hits (`!` o `?`):
+```bash
+cat *.tbl | grep '!\|?' | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results-with-any-Evalue.csv
+```
