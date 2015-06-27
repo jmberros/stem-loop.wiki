@@ -3,8 +3,8 @@
 Comenzar a trabajar en un directorio nuevo:
 
 ```bash
-mkdir my-search
-cd my-search
+mkdir new_project
+cd new_project
 ```
 
 Poner todos los accession-codes en un archivo de texto (un código por línea):
