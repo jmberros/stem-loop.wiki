@@ -33,7 +33,7 @@ Una vez que todos los modelos ya estén calibrados (archivos terminados en `.c.c
 es conveniente copiarlos a un nuevo directorio junto con los FASTAs que se quieren
 usar para la búsqueda.
 
-## Realizar la búsqueda con los modelos descargados
+## Realizar una búsqueda usando los modelos descargados
 
 A partir de aquí hay dos opciones:
 
