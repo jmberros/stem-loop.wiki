@@ -41,7 +41,7 @@ Hay dos opciones para buscar utilizando los modelos:
 ```bash
 cmpress.py [-o minifam.cm]
 ```
-Este comando concatena todos los modelos del directorio en una base de datos y luego la indexa. El `-o all_models.cm` es opcional, sirve para elegir el nombre de la base de datos que se va a crear.
+Este comando concatena todos los modelos del directorio en una base de datos y luego la indexa. El `-o minifam.cm` es opcional, sirve para elegir el nombre de la base de datos que se va a crear.
 
 ```bash
 cmscan-enqueue.py minifam.cm --fasta some_fasta.fa
