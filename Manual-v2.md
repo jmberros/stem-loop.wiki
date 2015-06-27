@@ -46,7 +46,7 @@ Este comando concatena todos los modelos del directorio en una base de datos y l
 ```bash
 cmscan-enqueue.py minifam.cm --fasta some_fasta.fa
 ```
-Este comando encola un único trabajo de búsqueda del FASTA `some_fasta.fa` en todos los modelos (reunidos en `minifam.cm`).
+Este comando encola un único trabajo de búsqueda de todos los modelos reunidos en `minifam.cm` en el FASTA `some_fasta.fa`.
 
 ### 2. Correr `cmsearch` para cada combinación de modelo/FASTA por separado (muchos trabajos cortos)
 
