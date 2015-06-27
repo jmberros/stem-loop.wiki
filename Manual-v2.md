@@ -27,7 +27,9 @@ cat accession-codes | download-stockholms.rb | cmbuild.rb | cmcalibrate-enqueue.
 2. se creará el modelo de covarianza para cada stockholm
 3. se encolará el trabajo de calibración para cada modelo
 
-Una vez que se tienen todos los modelos calibrados (archivos terminados en `.c.cm`),
+En este punto hay que esperar a que el servidor termine de calibrar los modelos.
+Dependiendo de la cantidad y complejidad de los modelos, esto puede tardar horas o días.
+Una vez que todos los modelos ya estén calibrados (archivos terminados en `.c.cm`),
 es conveniente copiarlos a un nuevo directorio junto con los FASTAs que se quieren
 usar para la búsqueda.
 
