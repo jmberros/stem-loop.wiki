@@ -1,4 +1,4 @@
-# Descargar los modelos de Rfam y calibrarlos
+## Descargar los modelos de Rfam y calibrarlos
 
 Comenzar a trabajar en un directorio nuevo:
 
@@ -31,11 +31,11 @@ Una vez que se tienen todos los modelos calibrados (archivos terminados en `.c.c
 es conveniente copiarlos a un nuevo directorio junto con los FASTAs que se quieren
 usar para la búsqueda.
 
-# Realizar la búsqueda con los modelos descargados
+## Realizar la búsqueda con los modelos descargados
 
 A partir de aquí hay dos opciones:
 
-## 1. Juntar todos los modelos en una database y correr `cmscan` (un solo trabajo largo)
+### 1. Juntar todos los modelos en una database y correr `cmscan` (un solo trabajo largo)
 ```bash
 cmpress.py [-o minifam.cm]
 ```
@@ -45,7 +45,7 @@ Este comando concatena todos los modelos del directorio en una base de datos y l
 cmscan.py minifam.cm --fasta some_fasta.fa
 ```
 
-## 2. Correr `cmsearch` para cada combinación de modelo/FASTA por separado (muchos trabajos cortos)
+### 2. Correr `cmsearch` para cada combinación de modelo/FASTA por separado (muchos trabajos cortos)
 
 ```bash
 cmsearch.rb [--max]
