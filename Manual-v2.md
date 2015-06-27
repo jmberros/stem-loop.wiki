@@ -63,12 +63,12 @@ Sea cual fuere el comando utilizado (`cmscan.py` o `cmsearch.rb`), los resultado
 
 Para tomar sólo los hits sobre el umbral de inclusión (`!`):
 ```bash
-cat *.tbl | grep ! | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results.csv
+cat *.tbl | grep ! | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results-over-threshold.csv
 ```
 
 Para tomar todos los hits (`!` o `?`):
 ```bash
-cat *.tbl | grep '!\|?' | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results-with-any-Evalue.csv
+cat *.tbl | grep '!\|?' | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results.csv
 ```
 
-Los archivos de resultados (`all-results.csv` o `all-results-with-any-Evalue.csv`) pueden abrirse con Excel.
+Los archivos de resultados (`all-results-over-threshold.csv` o `all-results.csv`) pueden abrirse con Excel.
