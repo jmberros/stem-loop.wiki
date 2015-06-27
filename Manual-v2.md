@@ -70,3 +70,5 @@ Para tomar todos los hits (`!` o `?`):
 ```bash
 cat *.tbl | grep '!\|?' | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results-with-any-Evalue.csv
 ```
+
+Los archivos de resultados (`all-results.csv` o `all-results-with-any-Evalue.csv`) pueden abrirse con Excel.
