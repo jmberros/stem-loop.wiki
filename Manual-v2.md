@@ -35,7 +35,7 @@ usar para la búsqueda.
 
 ## Hacer una búsqueda usando los modelos descargados
 
-A partir de aquí hay dos opciones:
+Hay dos opciones para buscar utilizando los modelos:
 
 ### 1. Juntar todos los modelos en una database y correr `cmscan` (un solo trabajo largo)
 ```bash
