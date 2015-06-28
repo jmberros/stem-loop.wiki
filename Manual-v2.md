@@ -44,9 +44,9 @@ cmpress.py [-o minifam.cm]
 Este comando concatena todos los modelos del directorio en una base de datos y luego la indexa. El `-o minifam.cm` es opcional, sirve para elegir el nombre de la base de datos que se va a crear.
 
 ```bash
-cmscan-enqueue.py minifam.cm --fasta some_fasta.fa
+cmscan-enqueue.py minifam.cm --fasta ANT01-metagenome.fna
 ```
-Este comando encola un único trabajo de búsqueda de todos los modelos reunidos en `minifam.cm` en el FASTA `some_fasta.fa`.
+Este comando encola un único trabajo de búsqueda de todos los modelos reunidos en `minifam.cm` en el FASTA `ANT01-metagenome.fna`.
 
 ### 2. Correr `cmsearch` para cada combinación de modelo/FASTA por separado (muchos trabajos cortos)
 
