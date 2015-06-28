@@ -50,10 +50,12 @@ Este comando encola un único trabajo de búsqueda de todos los modelos reunidos
 
 ### 2. Correr `cmsearch` para cada combinación de modelo/FASTA por separado (muchos trabajos cortos)
 
+Como opción alternativa al `cmscan`, una vez reunidos los modelos calibrados y los FASTA en un mismo directorio, se puede correr el siguiente comando:
+
 ```bash
 cmsearch.rb [--max]
 ```
-Este comando busca cada modelo en cada FASTA presente en el directorio.
+Este comando busca cada modelo en cada FASTA presente en el directorio, usando `cmsearch`.
 Se crea un archivo de resultados nuevo por cada combinación modelo/FASTA.
 El `--max` es opcional; hace una búsqueda extremadamente lenta, pero más exhaustiva.
 
