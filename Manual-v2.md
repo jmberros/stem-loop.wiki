@@ -34,7 +34,7 @@ resta copiar en este directorio el o los FASTAs que se quieren usar para la bús
 
 ## Hacer una búsqueda usando los modelos descargados
 
-Hay dos opciones para buscar utilizando los modelos, (1) usar `cmsearch` en trabajos separados por cada combinación modelo/target-sequence, o (2) `cmscan` en un único trabajo largo.
+Hay dos opciones para buscar utilizando los modelos, (1) usar `cmsearch` en trabajos separados por cada combinación modelo/FASTA, o (2) usar `cmscan` en un único trabajo largo que busca todos los modelos en todos los FASTA.
 
 ### 1. Juntar todos los modelos en una database y correr `cmscan` (un solo trabajo largo)
 ```bash
