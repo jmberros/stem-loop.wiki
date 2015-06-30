@@ -38,9 +38,9 @@ Hay dos opciones para buscar utilizando los modelos, (1) usar `cmscan.py`, que c
 
 ### 1. Juntar todos los modelos en una database y correr `cmscan` (un solo trabajo largo)
 ```bash
-cmpress.py [-o minifam.cm]
+cmpress.py -o minifam.cm
 ```
-Este comando concatena todos los modelos del directorio en una base de datos y luego la indexa con `cmpress`. El `-o minifam.cm` es opcional, sirve para elegir el nombre de la base de datos que se va a crear.
+Este comando concatena todos los modelos del directorio en un archivo único (con nombre `minifam.cm` en el ejemplo) y luego indexa esa 'base de datos' con `cmpress`. El resultado son varios archivos del mismo nombre y distinta extensión, creados por INFERNAL.
 
 ```bash
 cmscan-enqueue.py minifam.cm --fasta ANT01-metagenome.fna
