@@ -46,7 +46,7 @@ Este comando concatena todos los modelos del directorio en una base de datos y l
 ```bash
 cmscan-enqueue.py minifam.cm --fasta ANT01-metagenome.fna
 ```
-Este comando encola un único trabajo de búsqueda de todos los modelos reunidos en `minifam.cm` en el FASTA `ANT01-metagenome.fna`.
+Este comando encola un único trabajo de búsqueda de todos los modelos reunidos en `minifam.cm` en el FASTA `ANT01-metagenome.fna`. Los resultados se vuelcan en dos archivos, uno con el output completo, otro con la tabla de resumen. En este caso serán: `minifam__in__ANT01-metagnome.cmscan-output y minifam__in__ANT01-metagnome.cmscan-tbl`.
 
 ### 2. Correr `cmsearch` para cada combinación de modelo/FASTA por separado (muchos trabajos cortos)
 
