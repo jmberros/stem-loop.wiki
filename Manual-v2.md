@@ -59,14 +59,14 @@ Se crean dos archivos de resultados por cada combinación modelo/FASTA: uno con 
 
 ## Crear un .csv con los resultados
 
-Sea cual fuere el comando utilizado (`cmscan.py` o `cmsearch.rb`), los resultados se vuelcan en archivos `.cmscan-tbl` o `.cmsearch-tbl` que pueden transformarse en CSVs con el siguiente comando:
+Sea cual fuere el comando utilizado (`cmscan.py` o `cmsearch.rb`), los resultados se vuelcan en archivos `.cmscan-tbl` o `.cmsearch-tbl` que pueden transformarse en CSVs eligiendo uno de los siguientes comandos:
 
-Para tomar sólo los hits sobre el umbral de inclusión (`!`):
+* Para tomar sólo los **hits sobre el umbral de inclusión** (`!`):
 ```bash
 cat *tbl | grep ! | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results-over-threshold.csv
 ```
 
-Para tomar todos los hits (`!` o `?`):
+* Para tomar **todos los hits** (`!` o `?`):
 ```bash
 cat *tbl | grep '!\|?' | awk '{ s=""; for (i=1; i<=17; i++) s=s $i ","; print s }' > all-results.csv
 ```
