@@ -60,7 +60,7 @@ Se crean dos archivo de resultados por cada combinación modelo/FASTA: uno con e
 
 ## Crear un .csv con los resultados
 
-Sea cual fuere el comando utilizado (`cmscan.py` o `cmsearch.rb`), los resultados se vuelcan en archivos `.tbl` que pueden transformarse en CSVs con el siguiente comando:
+Sea cual fuere el comando utilizado (`cmscan.py` o `cmsearch.rb`), los resultados se vuelcan en archivos `.cmscan-tbl` o `.cmsearch-tbl` que pueden transformarse en CSVs con el siguiente comando:
 
 Para tomar sólo los hits sobre el umbral de inclusión (`!`):
 ```bash
