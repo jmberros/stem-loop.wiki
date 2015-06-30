@@ -55,7 +55,7 @@ Como opción alternativa al `cmscan`, una vez reunidos los modelos calibrados y 
 cmsearch.rb [--max]
 ```
 Este comando busca cada modelo `*.c.cm` en cada FASTA presente en el directorio, usando `cmsearch`.
-Se crean dos archivo de resultados por cada combinación modelo/FASTA: uno con el output completo, otro con la tabla resumida. El `--max` es opcional; hace una búsqueda extremadamente lenta, pero más exhaustiva.
+Se crean dos archivos de resultados por cada combinación modelo/FASTA: uno con el output completo, otro con la tabla resumida. El `--max` es opcional; hace una búsqueda extremadamente lenta, pero más exhaustiva.
 
 ## Crear un .csv con los resultados
 
