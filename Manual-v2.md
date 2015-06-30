@@ -30,12 +30,11 @@ cat accession-codes | download-stockholms.rb | cmbuild.rb | cmcalibrate-enqueue.
 En este punto hay que esperar a que el servidor termine de calibrar los modelos.
 Dependiendo de la cantidad y complejidad de los modelos, esto puede tardar horas o días.
 Una vez que todos los modelos ya estén calibrados (archivos terminados en `.c.cm`),
-es conveniente copiarlos a un nuevo directorio junto con los FASTAs que se quieren
-usar para la búsqueda.
+resta copiar en este directorio el o los FASTAs que se quieren usar para la búsqueda.
 
 ## Hacer una búsqueda usando los modelos descargados
 
-Hay dos opciones para buscar utilizando los modelos:
+Hay dos opciones para buscar utilizando los modelos, (1) usar `cmsearch` en trabajos separados por cada combinación modelo/target-sequence, o (2) `cmscan` en un único trabajo largo.
 
 ### 1. Juntar todos los modelos en una database y correr `cmscan` (un solo trabajo largo)
 ```bash
